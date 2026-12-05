@@ -9,36 +9,43 @@
 <meta property="og:title" content="Momentum · Habeeb E Sadeed">
 <meta property="og:description" content="A team goal and KPI tracker with pace tracking and Stripe and PayPal subscriptions, built with PHP 8 and MySQL.">
 <meta property="og:image" content="https://hsadeed13.github.io/projects/momentum/img/01-overview.webp">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Sans+3:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
 /* Layout idea: a hiring manager's case file. Thesis + product shot up top, a spec strip,
    then three screenshot tours (site, admin, phone) and the engineering notes behind them. */
 :root {
-  --paper: #f6f4f1;
+  --paper: #eef3fb;
   --surface: #ffffff;
-  --ink: #16181d;
-  --muted: #5d6270;
-  --line: #e2ddd6;
-  --accent: #e8590c;
-  --accent-soft: #fdebdf;
-  --frame: #20232b;
-  --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
-  --font-body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+  --ink: #0f2547;
+  --muted: #4c5f7d;
+  --line: #d6e0f0;
+  --accent: #1f5fd1;
+  --accent-soft: #e1ebfc;
+  --frame: #12305e;
+  --hero: linear-gradient(180deg, #dfe9f9 0%, var(--paper) 100%);
+  --shadow: 0 1px 2px rgba(17, 49, 99, .06), 0 10px 28px -12px rgba(17, 49, 99, .22);
+  --shadow-lg: 0 2px 4px rgba(17, 49, 99, .08), 0 28px 56px -24px rgba(17, 49, 99, .38);
+  --font-display: "Times New Roman", Times, "Liberation Serif", serif;
+  --font-body: "Times New Roman", Times, "Liberation Serif", serif;
+  --font-mono: "Times New Roman", Times, "Liberation Serif", serif;
+  --font-code: ui-monospace, Consolas, "Courier New", monospace;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --paper: #121419; --surface: #1a1d24; --ink: #eceae6; --muted: #a2a6b2;
-    --line: #2c3039; --accent: #ff8a3d; --accent-soft: #3a2416; --frame: #0b0c10;
+    --paper: #0d1d3a; --surface: #14294f; --ink: #eaf1ff; --muted: #a9bbdb;
+    --line: #23406f; --accent: #6ea4ff; --accent-soft: #1b3766; --frame: #091631;
+    --hero: linear-gradient(180deg, #13295a 0%, var(--paper) 100%);
+    --shadow: 0 1px 2px rgba(0, 0, 0, .25), 0 12px 30px -12px rgba(2, 10, 30, .65);
+    --shadow-lg: 0 2px 4px rgba(0, 0, 0, .3), 0 30px 60px -24px rgba(2, 10, 30, .8);
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --paper: #121419; --surface: #1a1d24; --ink: #eceae6; --muted: #a2a6b2;
-  --line: #2c3039; --accent: #ff8a3d; --accent-soft: #3a2416; --frame: #0b0c10;
+  --paper: #0d1d3a; --surface: #14294f; --ink: #eaf1ff; --muted: #a9bbdb;
+  --line: #23406f; --accent: #6ea4ff; --accent-soft: #1b3766; --frame: #091631;
+  --hero: linear-gradient(180deg, #13295a 0%, var(--paper) 100%);
+  --shadow: 0 1px 2px rgba(0, 0, 0, .25), 0 12px 30px -12px rgba(2, 10, 30, .65);
+  --shadow-lg: 0 2px 4px rgba(0, 0, 0, .3), 0 30px 60px -24px rgba(2, 10, 30, .8);
   color-scheme: dark;
 }
 
@@ -180,6 +187,24 @@ dialog p { color: #e8e6e2; text-align: center; margin: 12px 0 0; font-size: 16px
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
+/* Blue theme with shadows, Times New Roman (overrides) */
+body { background: var(--hero) no-repeat, var(--paper); background-size: 100% 720px, auto; font-size: 19px; line-height: 1.65; }
+h1, h2, h3 { letter-spacing: -0.005em; font-weight: 700; }
+.hero h1 { font-weight: 700; letter-spacing: -0.02em; }
+.label { letter-spacing: .1em; font-size: 13px; }
+.num { font-size: 15px; }
+.topnav .back { font-size: 15px; letter-spacing: .02em; }
+.browser { box-shadow: var(--shadow-lg); }
+.browser-bar span { font-family: var(--font-code); }
+.zoom:hover .browser { box-shadow: 0 40px 70px -28px rgba(17, 49, 99, .5), 0 0 0 1px var(--accent); }
+.spec, .col, .notes { border-color: transparent; box-shadow: var(--shadow); }
+.stack span { box-shadow: var(--shadow); border-color: transparent; font-size: 15px; }
+.phone { box-shadow: var(--shadow-lg); }
+.closing { background: linear-gradient(135deg, #12305e 0%, #1f5fd1 100%); color: #fff; box-shadow: var(--shadow-lg); }
+.closing p { color: rgba(255, 255, 255, .82); }
+.closing .label, .closing a { color: #cfe0ff !important; }
+code { font-family: var(--font-code); }
+.tables { font-size: 15px; }
 </style>
 </head>
 <body>
