@@ -10,32 +10,25 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://hsadeed13.github.io/projects/toppick-reviews/img/01-home.webp">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%2316181d%22/%3E%3Ctext x=%2232%22 y=%2243%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-weight=%22700%22 font-size=%2228%22 fill=%22%23ff8a3d%22%3EHS%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Sans+3:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
 /* Layout idea: a developer's index card. Oversized name, a terminal-style status line,
    featured projects shown as real product, then skills and contact. */
 :root {
-  --paper: #f6f4f1;
+  --paper: #e9f2fc;
   --surface: #ffffff;
-  --ink: #16181d;
-  --muted: #5d6270;
-  --line: #e2ddd6;
+  --ink: #10233f;
+  --muted: #4d6380;
+  --line: #cfdff1;
   --accent: #e8590c;
   --accent-soft: #fdebdf;
-  --frame: #20232b;
-  --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
-  --font-body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+  --frame: #cfe1f6;
+  --blue: #1f5fae;
+  --shadow: 0 1px 2px rgba(20, 60, 120, .06), 0 14px 32px -14px rgba(20, 60, 120, .25);
+  --shadow-lg: 0 2px 4px rgba(20, 60, 120, .08), 0 30px 60px -26px rgba(20, 60, 120, .4);
+  --font-display: "Times New Roman", Times, "Liberation Serif", serif;
+  --font-body: "Times New Roman", Times, "Liberation Serif", serif;
+  --font-mono: "Times New Roman", Times, "Liberation Serif", serif;
   color-scheme: light;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #121419; --surface: #1a1d24; --ink: #eceae6; --muted: #a2a6b2;
-    --line: #2c3039; --accent: #ff8a3d; --accent-soft: #3a2416; --frame: #0b0c10;
-    color-scheme: dark;
-  }
 }
 
 * { box-sizing: border-box; }
@@ -157,6 +150,35 @@ footer { padding: 32px 0 48px; color: var(--muted); font-size: 15px; display: fl
   * { transition: none !important; }
   html { scroll-behavior: auto; }
 }
+/* Light blue theme, orange accents, Times New Roman */
+body { background: linear-gradient(180deg, #d6e8fb 0, var(--paper) 760px) no-repeat, var(--paper); font-size: 19px; line-height: 1.65; }
+h1, h2, h3 { font-weight: 700; letter-spacing: -0.01em; }
+.hero h1 { font-weight: 700; letter-spacing: -0.03em; }
+.hero h1 span { color: var(--accent); }
+.mark { background: var(--blue); color: #fff; font-weight: 700; box-shadow: var(--shadow); }
+.label { font-size: 13px; letter-spacing: .1em; }
+.num { font-size: 15px; }
+.status { font-size: 15px; box-shadow: var(--shadow); border-color: transparent; }
+.btn { box-shadow: var(--shadow); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn.primary:hover { background: #c94a06; border-color: #c94a06; }
+.btn:not(.primary) { background: var(--surface); border-color: var(--line); color: var(--ink); }
+.btn:not(.primary):hover { border-color: var(--blue); color: var(--blue); }
+section { border-top-color: var(--line); }
+.project, .skills, .cert { border-color: transparent; box-shadow: var(--shadow); }
+.project:hover { border-color: transparent; box-shadow: var(--shadow-lg), 0 0 0 2px var(--accent); }
+.project-shot { background: linear-gradient(160deg, #d9e8f8 0%, #b9d3f1 100%); }
+.project-shot img { box-shadow: 0 18px 40px -18px rgba(16, 50, 100, .45); }
+.cert-shot { background: linear-gradient(160deg, #d9e8f8 0%, #b9d3f1 100%); }
+.chips span { font-size: 15px; background: #f3f8fe; border-color: var(--line); }
+.points li::before { background: var(--accent); }
+.skill h3 { color: var(--blue); }
+.skill + .skill { border-left-color: var(--line); }
+.contact { background: linear-gradient(135deg, #17457f 0%, #2f74c0 100%); color: #fff; box-shadow: var(--shadow-lg); }
+.contact p { color: rgba(255, 255, 255, .85); }
+.contact .label { color: #ffb489; }
+.contact .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.nav a.link:hover { color: var(--accent); }
 </style>
 </head>
 <body>
