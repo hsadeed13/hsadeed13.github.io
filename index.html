@@ -124,8 +124,20 @@ section { padding: 64px 0; border-top: 1px solid var(--line); }
 .contact .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
 footer { padding: 32px 0 48px; color: var(--muted); font-size: 15px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 
+/* Certificates */
+.cert { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); background: var(--surface); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
+.cert-shot { background: var(--frame); padding: 28px; display: grid; place-items: center; }
+.cert-shot img { border-radius: 8px; box-shadow: 0 20px 40px -24px rgba(0,0,0,.6); background: #fff; }
+.cert-body { padding: 32px 34px; display: grid; gap: 16px; align-content: center; }
+.cert-body h3 { font-size: 28px; font-weight: 800; line-height: 1.1; }
+.cert-body p { margin: 0; color: var(--muted); }
+.facts { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 6px 28px; margin: 0; }
+.facts dt { font: 600 12px/1 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.facts dd { margin: 6px 0 0; font-weight: 600; }
+.cert .actions .btn { font-size: 16px; padding: 12px 18px; }
+
 @media (max-width: 900px) {
-  .project, .about { grid-template-columns: 1fr; }
+  .project, .about, .cert { grid-template-columns: 1fr; }
   .hero-foot { grid-template-columns: 1fr; }
   .skills { grid-template-columns: 1fr 1fr; }
   .skill:nth-child(3) { border-left: 0; }
@@ -155,6 +167,7 @@ footer { padding: 32px 0 48px; color: var(--muted); font-size: 15px; display: fl
     <ul>
       <li><a class="link" href="#work">Work</a></li>
       <li><a class="link" href="#skills">Skills</a></li>
+      <li><a class="link" href="#certificates">Certificates</a></li>
       <li><a class="link" href="#contact">Contact</a></li>
     </ul>
   </nav>
@@ -259,6 +272,31 @@ footer { padding: 32px 0 48px; color: var(--muted); font-size: 15px; display: fl
         <ul><li>Git &amp; GitHub</li><li>Composer &amp; npm</li><li>XAMPP / WAMP</li><li>VS Code, PhpStorm</li></ul>
       </div>
     </div>
+  </section>
+
+  <section class="wrap" id="certificates">
+    <div class="sec-head">
+      <h2><span class="num">03</span>Certificates</h2>
+    </div>
+    <article class="cert">
+      <div class="cert-shot">
+        <a href="https://www.udemy.com/certificate/UC-e3062bdb-b097-4f48-822e-fcb00dcf0a29/" rel="noopener" aria-label="View the certificate on Udemy">
+          <img src="https://udemy-certificate.s3.amazonaws.com/image/UC-e3062bdb-b097-4f48-822e-fcb00dcf0a29.jpg?v=1624468164000" width="1600" height="1190" loading="lazy" alt="Udemy certificate of completion awarded to Habeeb E Sadeed for Create your own UBER App with Flutter and Firebase">
+        </a>
+      </div>
+      <div class="cert-body">
+        <span class="label">Udemy · Certificate of completion</span>
+        <h3>Create your own Uber app with Flutter &amp; Firebase</h3>
+        <p>An 18-hour course on building an Uber-style ride-hailing app with Flutter and Firebase.</p>
+        <dl class="facts">
+          <div><dt>Completed</dt><dd>June 2021</dd></div>
+          <div><dt>Length</dt><dd>18 hours</dd></div>
+          <div><dt>Instructor</dt><dd>Coding Cafe</dd></div>
+        </dl>
+        <div class="chips"><span>Flutter</span><span>Dart</span><span>Firebase</span><span>Mobile apps</span></div>
+        <div class="actions"><a class="btn primary" href="https://www.udemy.com/certificate/UC-e3062bdb-b097-4f48-822e-fcb00dcf0a29/" rel="noopener">Verify on Udemy</a></div>
+      </div>
+    </article>
   </section>
 
   <section class="wrap" id="contact" style="border-top:0;padding-top:8px">
