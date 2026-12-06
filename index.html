@@ -128,6 +128,7 @@ footer { padding: 32px 0 48px; color: var(--muted); font-size: 15px; display: fl
 .facts dt { font: 600 12px/1 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .facts dd { margin: 6px 0 0; font-weight: 600; }
 .cert .actions .btn { font-size: 16px; padding: 12px 18px; }
+.cert + .cert { margin-top: 28px; }
 
 @media (max-width: 900px) {
   .project, .about, .cert { grid-template-columns: 1fr; }
@@ -300,6 +301,25 @@ section { border-top-color: var(--line); }
     <div class="sec-head">
       <h2><span class="num">03</span>Certificates</h2>
     </div>
+    <article class="cert">
+      <div class="cert-shot">
+        <a href="certificates/oracle-java-foundations.jpg" aria-label="View the Oracle Academy certificate full size">
+          <img src="certificates/oracle-java-foundations.jpg" width="1056" height="816" loading="lazy" alt="Oracle Academy award of course completion presented to Habeeb E Sadeed for Java Foundations, 30th July 2022">
+        </a>
+      </div>
+      <div class="cert-body">
+        <span class="label">Oracle Academy · Award of course completion</span>
+        <h3>Java Foundations</h3>
+        <p>Oracle Academy's Java Foundations course, covering the core Java language and object-oriented programming.</p>
+        <dl class="facts">
+          <div><dt>Completed</dt><dd>July 2022</dd></div>
+          <div><dt>Issuer</dt><dd>Oracle Academy</dd></div>
+          <div><dt>Language</dt><dd>Java</dd></div>
+        </dl>
+        <div class="chips"><span>Java</span><span>OOP</span><span>Programming fundamentals</span></div>
+        <div class="actions"><a class="btn primary" href="certificates/oracle-java-foundations.jpg">View certificate</a></div>
+      </div>
+    </article>
     <article class="cert">
       <div class="cert-shot">
         <a href="https://www.udemy.com/certificate/UC-e3062bdb-b097-4f48-822e-fcb00dcf0a29/" rel="noopener" aria-label="View the certificate on Udemy">
