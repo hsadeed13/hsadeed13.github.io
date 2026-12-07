@@ -131,6 +131,9 @@ footer { padding: 32px 0 48px; color: var(--muted); font-size: 15px; display: fl
 .cert + .cert { margin-top: 28px; }
 .cert-shot.portrait img { max-height: 520px; width: auto; }
 .cert .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.cert-group + .cert-group { margin-top: 56px; }
+.cert-subhead { display: flex; align-items: center; gap: 14px; margin: 0 0 22px; font-size: 26px; font-weight: 700; color: var(--blue); }
+.cert-subhead::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 
 @media (max-width: 900px) {
   .project, .about, .cert { grid-template-columns: 1fr; }
@@ -303,6 +306,34 @@ section { border-top-color: var(--line); }
     <div class="sec-head">
       <h2><span class="num">03</span>Certificates</h2>
     </div>
+    <div class="cert-group" id="certificates-research">
+    <h3 class="cert-subhead">Research</h3>
+    <article class="cert">
+      <div class="cert-shot portrait">
+        <a href="certificates/inventx-2025-silver-award.jpg" aria-label="View the iNVENTX 2025 Silver award certificate full size">
+          <img src="certificates/inventx-2025-silver-award.jpg" width="1000" height="1295" loading="lazy" alt="iNVENTX Invention Competition 2025 certificate of award: Silver awarded to Habeeb E Sadeed, Dr. Syabeela Bt Syahali and Prof. Ir. Dr. Koo Voon Chet for the research project Theoretical Scattering Modelling Using Surface Integral Equation, 21 July 2025">
+        </a>
+      </div>
+      <div class="cert-body">
+        <span class="label">iNVENTX Invention Competition 2025 · Silver award</span>
+        <h3>Theoretical Scattering Modelling Using Surface Integral Equation</h3>
+        <p>Silver award at the iNVENTX Invention Competition 2025, hosted by Multimedia University and conferred by INNOXTECH, the Association of Young Innovators and Technologists. Research carried out with Dr. Syabeela Bt Syahali and Prof. Ir. Dr. Koo Voon Chet.</p>
+        <dl class="facts">
+          <div><dt>Award</dt><dd>Silver</dd></div>
+          <div><dt>Date</dt><dd>21 July 2025</dd></div>
+          <div><dt>Host</dt><dd>MMU</dd></div>
+        </dl>
+        <div class="chips"><span>Scattering modelling</span><span>Surface integral equation</span><span>Electromagnetics</span><span>Research</span></div>
+        <div class="actions">
+          <a class="btn primary" href="certificates/inventx-2025-silver-award.jpg">View award certificate</a>
+          <a class="btn" href="certificates/inventx-2025-participation.jpg">View participation certificate</a>
+          <a class="btn" href="certificates/inventx-2025-certificates.pdf">Original PDF</a>
+        </div>
+      </div>
+    </article>
+    </div>
+    <div class="cert-group" id="certificates-education">
+    <h3 class="cert-subhead">Education &amp; Courses</h3>
     <article class="cert">
       <div class="cert-shot portrait">
         <a href="certificates/utem-bcs-degree.jpg" aria-label="View the UTeM degree certificate full size">
@@ -363,6 +394,7 @@ section { border-top-color: var(--line); }
         <div class="actions"><a class="btn primary" href="https://www.udemy.com/certificate/UC-e3062bdb-b097-4f48-822e-fcb00dcf0a29/" rel="noopener">Verify on Udemy</a></div>
       </div>
     </article>
+    </div>
   </section>
 
   <section class="wrap" id="contact" style="border-top:0;padding-top:8px">
