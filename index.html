@@ -129,6 +129,8 @@ footer { padding: 32px 0 48px; color: var(--muted); font-size: 15px; display: fl
 .facts dd { margin: 6px 0 0; font-weight: 600; }
 .cert .actions .btn { font-size: 16px; padding: 12px 18px; }
 .cert + .cert { margin-top: 28px; }
+.cert-shot.portrait img { max-height: 520px; width: auto; }
+.cert .actions { display: flex; flex-wrap: wrap; gap: 10px; }
 
 @media (max-width: 900px) {
   .project, .about, .cert { grid-template-columns: 1fr; }
@@ -301,6 +303,28 @@ section { border-top-color: var(--line); }
     <div class="sec-head">
       <h2><span class="num">03</span>Certificates</h2>
     </div>
+    <article class="cert">
+      <div class="cert-shot portrait">
+        <a href="certificates/utem-bcs-degree.jpg" aria-label="View the UTeM degree certificate full size">
+          <img src="certificates/utem-bcs-degree.jpg" width="706" height="983" loading="lazy" alt="Universiti Teknikal Malaysia Melaka degree certificate conferring the Bachelor of Computer Science (Software Development) with Honours upon Habeeb E Sadeed, Senate date 27th April 2022">
+        </a>
+      </div>
+      <div class="cert-body">
+        <span class="label">Universiti Teknikal Malaysia Melaka · Degree</span>
+        <h3>Bachelor of Computer Science (Software Development) with Honours</h3>
+        <p>Honours degree from UTeM's Faculty of Information &amp; Communication Technology, focused on software development. The supplement transcript also records the Oracle Java Foundations Junior Associate professional certification as completed.</p>
+        <dl class="facts">
+          <div><dt>Conferred</dt><dd>April 2022</dd></div>
+          <div><dt>Final CGPA</dt><dd>3.59 · Excellent</dd></div>
+          <div><dt>Faculty</dt><dd>ICT</dd></div>
+        </dl>
+        <div class="chips"><span>Software development</span><span>Computer science</span><span>Java</span></div>
+        <div class="actions">
+          <a class="btn primary" href="certificates/utem-bcs-degree.jpg">View degree certificate</a>
+          <a class="btn" href="certificates/utem-supplement-transcript.jpg">View supplement transcript</a>
+        </div>
+      </div>
+    </article>
     <article class="cert">
       <div class="cert-shot">
         <a href="certificates/oracle-java-foundations.jpg" aria-label="View the Oracle Academy certificate full size">
