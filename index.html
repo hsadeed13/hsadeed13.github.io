@@ -190,6 +190,7 @@ section { border-top-color: var(--line); }
 </style>
 <link rel="stylesheet" href="assets/motion.css">
 <link rel="stylesheet" href="assets/themes.css">
+<link rel="stylesheet" href="assets/certs.css">
 </head>
 <body>
 
@@ -403,19 +404,34 @@ section { border-top-color: var(--line); }
     <div class="sk-detail" aria-live="polite" hidden><p class="sk-hint">Pick a skill to see which projects use it, or filter by area above.</p></div>
   </section>
 
-  <section class="wrap" id="certificates">
+  <section class="wrap theme-gallery" id="certificates">
     <div class="sec-head">
       <h2><span class="num">04</span>Certificates</h2>
+      <p class="band-note">Tilt a certificate with your mouse, or click it to open the full-screen viewer.</p>
+    </div>
+    <div class="cg-stats" aria-label="Certificate summary">
+      <div class="cg-stat"><b data-count="1">1</b><span>Silver award</span></div>
+      <div class="cg-stat"><b data-count="2">2</b><span>Courses completed</span></div>
+      <div class="cg-stat"><b data-count="4">4</b><span>Certificates to view</span></div>
+    </div>
+    <div class="cg-tabs" role="group" aria-label="Filter certificates" hidden>
+      <button type="button" class="cg-tab" data-show="all" aria-pressed="true">All</button>
+      <button type="button" class="cg-tab" data-show="certificates-research" aria-pressed="false">Research</button>
+      <button type="button" class="cg-tab" data-show="certificates-courses" aria-pressed="false">Courses</button>
     </div>
     <div class="cert-group" id="certificates-research">
     <h3 class="cert-subhead">Research</h3>
     <article class="cert">
-      <div class="cert-shot portrait">
+      <div class="cert-shot portrait cg-stack">
+        <a class="cg-behind" href="certificates/inventx-2025-participation.jpg" aria-label="View the iNVENTX 2025 participation certificate full size" tabindex="-1">
+          <img src="certificates/inventx-2025-participation.jpg" width="1000" height="1295" loading="lazy" alt="">
+        </a>
         <a href="certificates/inventx-2025-silver-award.jpg" aria-label="View the iNVENTX 2025 Silver award certificate full size">
           <img src="certificates/inventx-2025-silver-award.jpg" width="1000" height="1295" loading="lazy" alt="iNVENTX Invention Competition 2025 certificate of award: Silver awarded to Habeeb E Sadeed, Dr. Syabeela Bt Syahali and Prof. Ir. Dr. Koo Voon Chet for the research project Theoretical Scattering Modelling Using Surface Integral Equation, 21 July 2025">
         </a>
       </div>
       <div class="cert-body">
+        <span class="cg-medal" aria-hidden="true"><b>Silver</b><small>2025</small></span>
         <span class="label">iNVENTX Invention Competition 2025 · Silver award</span>
         <h3>Theoretical Scattering Modelling Using Surface Integral Equation</h3>
         <p>Silver award at the iNVENTX Invention Competition 2025, hosted by Multimedia University and conferred by INNOXTECH, the Association of Young Innovators and Technologists. Research carried out with Dr. Syabeela Bt Syahali and Prof. Ir. Dr. Koo Voon Chet.</p>
@@ -498,5 +514,6 @@ section { border-top-color: var(--line); }
 
 <script src="assets/motion.js"></script>
 <script src="assets/themes.js"></script>
+<script src="assets/certs.js"></script>
 </body>
 </html>
