@@ -21,7 +21,7 @@
       entries.forEach(function (e) {
         if (e.isIntersecting) { e.target.classList.add('mx-in'); io.unobserve(e.target); }
       });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    }, { rootMargin: '0px', threshold: 0.04 });
     var vh = window.innerHeight;
     targets.forEach(function (el) {
       if (el.getBoundingClientRect().top < vh * 0.92) return;
