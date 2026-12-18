@@ -75,7 +75,11 @@
     'utem-supplement-transcript': 'UTeM · Supplement transcript',
     'oracle-java-foundations': 'Oracle Academy · Java Foundations',
     'udemy-angular-11': 'Udemy · Angular 11: Develop your first mobile app',
-    'udemy-certificate': 'Udemy · Create your own Uber app with Flutter & Firebase'
+    'udemy-certificate': 'Udemy · Create your own Uber app with Flutter & Firebase',
+    'reference-mashanum-osman-p1': 'Reference letter · Dr. Mashanum Osman · page 1',
+    'reference-mashanum-osman-p2': 'Reference letter · Dr. Mashanum Osman · page 2',
+    'reference-nor-hafeizah-hassan-p1': 'Reference letter · Dr. Nor Hafeizah Hassan · page 1',
+    'reference-nor-hafeizah-hassan-p2': 'Reference letter · Dr. Nor Hafeizah Hassan · page 2'
   };
   var capFor = function (src) {
     for (var k in captions) if (src.indexOf(k) !== -1) return captions[k];
