@@ -134,6 +134,8 @@ footer { padding: 32px 0 48px; color: var(--muted); font-size: 15px; display: fl
 .cert-group + .cert-group { margin-top: 56px; }
 .cert-subhead { display: flex; align-items: center; gap: 14px; margin: 0 0 22px; font-size: 26px; font-weight: 700; color: var(--blue); }
 .cert-subhead::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.cert.text-only { grid-template-columns: 1fr; }
+.cert.text-only .cert-body { padding: 30px 34px; }
 
 @media (max-width: 900px) {
   .project, .about, .cert { grid-template-columns: 1fr; }
@@ -207,6 +209,7 @@ section { border-top-color: var(--line); }
       <p class="lead">Web developer working with <strong>PHP, Laravel and MySQL</strong>. I build complete web applications: the database, the server logic, the admin tools behind them and front ends that work well on a phone.</p>
       <div class="actions">
         <a class="btn primary" href="projects/momentum/">See my latest project</a>
+        <a class="btn" href="cv/Habeeb-E-Sadeed-CV.pdf" download="Habeeb-E-Sadeed-CV.pdf"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Download CV</a>
         <a class="btn" href="https://github.com/hsadeed13">GitHub</a>
       </div>
     </div>
@@ -394,6 +397,18 @@ section { border-top-color: var(--line); }
         <div class="actions"><a class="btn primary" href="https://www.udemy.com/certificate/UC-e3062bdb-b097-4f48-822e-fcb00dcf0a29/" rel="noopener">Verify on Udemy</a></div>
       </div>
     </article>
+    <article class="cert text-only">
+      <div class="cert-body">
+        <span class="label">School education</span>
+        <h3>A Levels &amp; O Levels</h3>
+        <p>Completed O Levels in 2011, receiving the Daily Star Award for O Level results, and went on to complete A Levels in 2014.</p>
+        <dl class="facts">
+          <div><dt>A Levels</dt><dd>2014</dd></div>
+          <div><dt>O Levels</dt><dd>2011</dd></div>
+          <div><dt>Award</dt><dd>Daily Star Award</dd></div>
+        </dl>
+      </div>
+    </article>
     </div>
   </section>
 
@@ -404,6 +419,7 @@ section { border-top-color: var(--line); }
       <p>I'm looking for a web developer role. The best way to reach me is through GitHub, and I'm happy to walk you through any of my projects.</p>
       <div class="actions">
         <a class="btn primary" href="https://github.com/hsadeed13">github.com/hsadeed13</a>
+        <a class="btn" href="cv/Habeeb-E-Sadeed-CV.pdf" download="Habeeb-E-Sadeed-CV.pdf"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Download CV</a>
       </div>
     </div>
   </section>
