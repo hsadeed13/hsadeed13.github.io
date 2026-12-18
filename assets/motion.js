@@ -14,7 +14,7 @@
 
   // Scroll reveal: hide only what is still below the first screen, so nothing visible flickers
   var targets = document.querySelectorAll(
-    '.sec-head, .project, .cert, .sk-card, .sk-detail, .contact, .browser, .phone, .col, .spec, .stack, .notes, .tables, .closing, .thesis, .cert-subhead'
+    '.sec-head, .project, .cert, .tl-item, .sk-card, .sk-detail, .contact, .browser, .phone, .col, .spec, .stack, .notes, .tables, .closing, .thesis, .cert-subhead'
   );
   if (!reduce && 'IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
@@ -26,7 +26,7 @@
     targets.forEach(function (el) {
       if (el.getBoundingClientRect().top < vh * 0.92) return;
       // stagger siblings that sit in the same row
-      var sibs = el.parentElement ? Array.prototype.filter.call(el.parentElement.children, function (c) { return c.matches && c.matches('.sk-card, .browser, .phone, .col'); }) : [];
+      var sibs = el.parentElement ? Array.prototype.filter.call(el.parentElement.children, function (c) { return c.matches && c.matches('.sk-card, .browser, .phone, .col, .tl-item'); }) : [];
       var i = sibs.indexOf(el);
       if (i > 0) el.style.setProperty('--mx-delay', (Math.min(i, 5) * 0.08) + 's');
       el.classList.add('mx-reveal');

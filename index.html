@@ -189,6 +189,7 @@ section { border-top-color: var(--line); }
 .nav a.link:hover { color: var(--accent); }
 </style>
 <link rel="stylesheet" href="assets/motion.css">
+<link rel="stylesheet" href="assets/themes.css">
 </head>
 <body>
 
@@ -222,62 +223,85 @@ section { border-top-color: var(--line); }
 </header>
 
 <main>
-  <section class="wrap" id="education">
+  <section class="wrap theme-night" id="education">
     <div class="sec-head">
       <h2><span class="num">01</span>Education</h2>
+      <p class="band-note">From O Levels to a research master's. Open any step for the details.</p>
     </div>
-    <div class="edu-list">
-    <article class="cert text-only">
-      <div class="cert-body">
-        <span class="label">Multimedia University · Master's by research · 2023 – Present</span>
-        <h3>Master of Engineering Science</h3>
-        <p>Research on scattering models, supervised by Dr. Syabeela Bt Syahali and Prof. Ir. Dr. Koo Voon Chet at MMU. Currently on leave of absence and continuing the work online, with simulation results and a review paper on scattering models in vegetation media pending publication.</p>
-        <dl class="facts">
-          <div><dt>Started</dt><dd>2023</dd></div>
-          <div><dt>Status</dt><dd>In progress · online</dd></div>
-          <div><dt>University</dt><dd>MMU</dd></div>
-        </dl>
-        <div class="chips"><span>Scattering models</span><span>Vegetation media</span><span>Simulation</span></div>
-      </div>
-    </article>
-    <article class="cert text-only">
-      <div class="cert-body">
-        <span class="label">Universiti Teknikal Malaysia Melaka · Degree · 2018 – 2022</span>
-        <h3>Bachelor of Computer Science (Software Development) with Honours</h3>
-        <p>Honours degree studied from 2018 to 2022 at UTeM's Faculty of Information &amp; Communication Technology, focused on software development. The supplement transcript also records the Oracle Java Foundations Junior Associate professional certification as completed.</p>
-        <dl class="facts">
-          <div><dt>Studied</dt><dd>2018 – 2022</dd></div>
-          <div><dt>Final CGPA</dt><dd>3.59 · Excellent</dd></div>
-          <div><dt>University</dt><dd>UTeM</dd></div>
-        </dl>
-        <div class="chips"><span>Software development</span><span>Computer science</span><span>Java</span></div>
-        <div class="actions">
-          <a class="btn primary" href="certificates/utem-bcs-degree.jpg">View degree certificate</a>
-          <a class="btn" href="certificates/utem-supplement-transcript.jpg">View supplement transcript</a>
-        </div>
-      </div>
-    </article>
-    <article class="cert text-only">
-      <div class="cert-body">
-        <span class="label">School education · British Council</span>
-        <h3>A Levels &amp; O Levels</h3>
-        <p>Sat both O Levels (2011) and A Levels (2014) through the British Council, and received the Daily Star Award for O Level results.</p>
-        <dl class="facts">
-          <div><dt>A Levels</dt><dd>2014</dd></div>
-          <div><dt>O Levels</dt><dd>2011</dd></div>
-          <div><dt>O Level award</dt><dd>Daily Star Award</dd></div>
-        </dl>
-      </div>
-    </article>
-    </div>
+    <ol class="tl">
+      <li class="tl-item" style="--c:#a596ff">
+        <div class="tl-year"><span>2023</span><small>to present</small></div>
+        <span class="tl-dot" aria-hidden="true"></span>
+        <details class="tl-card" open>
+          <summary>
+            <span class="label">Multimedia University · Master's by research</span>
+            <h3>Master of Engineering Science</h3>
+            <span class="tl-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="tl-body">
+            <p>Research on scattering models, supervised by Dr. Syabeela Bt Syahali and Prof. Ir. Dr. Koo Voon Chet at MMU. Currently on leave of absence and continuing the work online, with simulation results and a review paper on scattering models in vegetation media pending publication.</p>
+            <dl class="facts">
+              <div><dt>Started</dt><dd>2023</dd></div>
+              <div><dt>Status</dt><dd>In progress · online</dd></div>
+              <div><dt>University</dt><dd>MMU</dd></div>
+            </dl>
+            <div class="chips"><span>Scattering models</span><span>Vegetation media</span><span>Simulation</span></div>
+          </div>
+        </details>
+      </li>
+      <li class="tl-item" style="--c:#ff9a52">
+        <div class="tl-year"><span>2018</span><small>to 2022</small></div>
+        <span class="tl-dot" aria-hidden="true"></span>
+        <details class="tl-card" open>
+          <summary>
+            <span class="label">Universiti Teknikal Malaysia Melaka · Degree</span>
+            <h3>Bachelor of Computer Science (Software Development) with Honours</h3>
+            <span class="tl-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="tl-body">
+            <p>Honours degree studied from 2018 to 2022 at UTeM's Faculty of Information &amp; Communication Technology, focused on software development. The supplement transcript also records the Oracle Java Foundations Junior Associate professional certification as completed.</p>
+            <dl class="facts">
+              <div><dt>Studied</dt><dd>2018 – 2022</dd></div>
+              <div><dt>Final CGPA</dt><dd><span class="tl-count" data-to="3.59">3.59</span> · Excellent</dd></div>
+              <div><dt>University</dt><dd>UTeM</dd></div>
+            </dl>
+            <div class="chips"><span>Software development</span><span>Computer science</span><span>Java</span></div>
+            <div class="actions">
+              <a class="btn primary" href="certificates/utem-bcs-degree.jpg">View degree certificate</a>
+              <a class="btn" href="certificates/utem-supplement-transcript.jpg">View supplement transcript</a>
+            </div>
+          </div>
+        </details>
+      </li>
+      <li class="tl-item" style="--c:#45d6b4">
+        <div class="tl-year"><span>2011</span><small>to 2014</small></div>
+        <span class="tl-dot" aria-hidden="true"></span>
+        <details class="tl-card" open>
+          <summary>
+            <span class="label">School education · British Council</span>
+            <h3>A Levels &amp; O Levels</h3>
+            <span class="tl-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="tl-body">
+            <p>Sat both O Levels (2011) and A Levels (2014) through the British Council, and received the Daily Star Award for O Level results.</p>
+            <dl class="facts">
+              <div><dt>A Levels</dt><dd>2014</dd></div>
+              <div><dt>O Levels</dt><dd>2011</dd></div>
+              <div><dt>O Level award</dt><dd><span class="tl-badge">&#9733; Daily Star Award</span></dd></div>
+            </dl>
+          </div>
+        </details>
+      </li>
+    </ol>
   </section>
 
-  <section class="wrap" id="work">
+  <section class="wrap theme-studio" id="work">
     <div class="sec-head">
       <h2><span class="num">02</span>Selected work</h2>
+      <p class="band-note">Move your mouse over a project, then open the case study.</p>
     </div>
 
-    <a class="project" href="projects/momentum/">
+    <a class="project" href="projects/momentum/" style="--p:#1f5fd1" data-num="01">
       <div class="project-shot">
         <img src="projects/momentum/img/01-overview.webp" width="1440" height="900" alt="Momentum overview with goals sorted by pace and a feed of recent updates">
       </div>
@@ -295,7 +319,7 @@ section { border-top-color: var(--line); }
       </div>
     </a>
 
-    <a class="project" href="projects/dietchart/">
+    <a class="project" href="projects/dietchart/" style="--p:#1f9d6b" data-num="02">
       <div class="project-shot">
         <img src="projects/dietchart/img/00-cover.webp" width="1180" height="738" alt="DietChart plan editor next to the patient's Today screen on a phone">
       </div>
@@ -313,7 +337,7 @@ section { border-top-color: var(--line); }
       </div>
     </a>
 
-    <a class="project" href="projects/toppick-reviews/">
+    <a class="project" href="projects/toppick-reviews/" style="--p:#e8590c" data-num="03">
       <div class="project-shot">
         <img src="projects/toppick-reviews/img/01-home.webp" width="1440" height="900" alt="TopPick Reviews home page with a dark hero, a search box and product cards">
       </div>
@@ -473,5 +497,6 @@ section { border-top-color: var(--line); }
 </footer>
 
 <script src="assets/motion.js"></script>
+<script src="assets/themes.js"></script>
 </body>
 </html>
