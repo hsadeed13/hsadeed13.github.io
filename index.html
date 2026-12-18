@@ -128,7 +128,7 @@ footer { padding: 32px 0 48px; color: var(--muted); font-size: 15px; display: fl
 .facts dt { font: 600 12px/1 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .facts dd { margin: 6px 0 0; font-weight: 600; }
 .cert .actions .btn { font-size: 16px; padding: 12px 18px; }
-.cert + .cert { margin-top: 28px; }
+.cert + .cert, .edu-list > .cert + .cert { margin-top: 28px; }
 .cert-shot.portrait img { max-height: 520px; width: auto; }
 .cert .actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .cert-group + .cert-group { margin-top: 56px; }
@@ -195,6 +195,7 @@ section { border-top-color: var(--line); }
   <nav class="nav" aria-label="Site">
     <a class="mark" href="./" aria-label="Habeeb E Sadeed, home">HS</a>
     <ul>
+      <li><a class="link" href="#education">Education</a></li>
       <li><a class="link" href="#work">Work</a></li>
       <li><a class="link" href="#skills">Skills</a></li>
       <li><a class="link" href="#certificates">Certificates</a></li>
@@ -217,9 +218,64 @@ section { border-top-color: var(--line); }
 </header>
 
 <main>
+  <section class="wrap" id="education">
+    <div class="sec-head">
+      <h2><span class="num">01</span>Education</h2>
+    </div>
+    <div class="edu-list">
+    <article class="cert text-only">
+      <div class="cert-body">
+        <span class="label">Multimedia University · Master's by research · 2023 – Present</span>
+        <h3>Master of Engineering Science</h3>
+        <p>Research on scattering models, supervised by Dr. Syabeela Bt Syahali and Prof. Ir. Dr. Koo Voon Chet at MMU. Currently on leave of absence and continuing the work online, with simulation results and a review paper on scattering models in vegetation media pending publication.</p>
+        <dl class="facts">
+          <div><dt>Started</dt><dd>2023</dd></div>
+          <div><dt>Status</dt><dd>In progress · online</dd></div>
+          <div><dt>University</dt><dd>MMU</dd></div>
+        </dl>
+        <div class="chips"><span>Scattering models</span><span>Vegetation media</span><span>Simulation</span></div>
+      </div>
+    </article>
+    <article class="cert">
+      <div class="cert-shot portrait">
+        <a href="certificates/utem-bcs-degree.jpg" aria-label="View the UTeM degree certificate full size">
+          <img src="certificates/utem-bcs-degree.jpg" width="706" height="983" loading="lazy" alt="Universiti Teknikal Malaysia Melaka degree certificate conferring the Bachelor of Computer Science (Software Development) with Honours upon Habeeb E Sadeed, Senate date 27th April 2022">
+        </a>
+      </div>
+      <div class="cert-body">
+        <span class="label">Universiti Teknikal Malaysia Melaka · Degree · 2018 – 2022</span>
+        <h3>Bachelor of Computer Science (Software Development) with Honours</h3>
+        <p>Honours degree studied from 2018 to 2022 at UTeM's Faculty of Information &amp; Communication Technology, focused on software development. The supplement transcript also records the Oracle Java Foundations Junior Associate professional certification as completed.</p>
+        <dl class="facts">
+          <div><dt>Conferred</dt><dd>April 2022</dd></div>
+          <div><dt>Final CGPA</dt><dd>3.59 · Excellent</dd></div>
+          <div><dt>Faculty</dt><dd>ICT</dd></div>
+        </dl>
+        <div class="chips"><span>Software development</span><span>Computer science</span><span>Java</span></div>
+        <div class="actions">
+          <a class="btn primary" href="certificates/utem-bcs-degree.jpg">View degree certificate</a>
+          <a class="btn" href="certificates/utem-supplement-transcript.jpg">View supplement transcript</a>
+        </div>
+      </div>
+    </article>
+    <article class="cert text-only">
+      <div class="cert-body">
+        <span class="label">School education · British Council</span>
+        <h3>A Levels &amp; O Levels</h3>
+        <p>Sat both O Levels (2011) and A Levels (2014) through the British Council, and received the Daily Star Award for O Level results.</p>
+        <dl class="facts">
+          <div><dt>A Levels</dt><dd>2014</dd></div>
+          <div><dt>O Levels</dt><dd>2011</dd></div>
+          <div><dt>O Level award</dt><dd>Daily Star Award</dd></div>
+        </dl>
+      </div>
+    </article>
+    </div>
+  </section>
+
   <section class="wrap" id="work">
     <div class="sec-head">
-      <h2><span class="num">01</span>Selected work</h2>
+      <h2><span class="num">02</span>Selected work</h2>
     </div>
 
     <a class="project" href="projects/momentum/">
@@ -279,7 +335,7 @@ section { border-top-color: var(--line); }
 
   <section class="wrap" id="skills">
     <div class="sec-head">
-      <h2><span class="num">02</span>Skills</h2>
+      <h2><span class="num">03</span>Skills</h2>
     </div>
     <div class="skills">
       <div class="skill">
@@ -307,7 +363,7 @@ section { border-top-color: var(--line); }
 
   <section class="wrap" id="certificates">
     <div class="sec-head">
-      <h2><span class="num">03</span>Certificates</h2>
+      <h2><span class="num">04</span>Certificates</h2>
     </div>
     <div class="cert-group" id="certificates-research">
     <h3 class="cert-subhead">Research</h3>
@@ -326,7 +382,7 @@ section { border-top-color: var(--line); }
           <div><dt>Date</dt><dd>21 July 2025</dd></div>
           <div><dt>Host</dt><dd>MMU</dd></div>
         </dl>
-        <div class="chips"><span>Scattering modelling</span><span>Surface integral equation</span><span>Electromagnetics</span><span>Research</span></div>
+        <div class="chips"><span>Scattering modelling</span><span>Surface integral equation</span><span>Electromagnetics</span></div>
         <div class="actions">
           <a class="btn primary" href="certificates/inventx-2025-silver-award.jpg">View award certificate</a>
           <a class="btn" href="certificates/inventx-2025-participation.jpg">View participation certificate</a>
@@ -335,43 +391,8 @@ section { border-top-color: var(--line); }
       </div>
     </article>
     </div>
-    <div class="cert-group" id="certificates-education">
-    <h3 class="cert-subhead">Education &amp; Courses</h3>
-    <article class="cert text-only">
-      <div class="cert-body">
-        <span class="label">Multimedia University · Master's by research · 2023 – Present</span>
-        <h3>Master of Engineering Science</h3>
-        <p>Research on scattering models, supervised by Dr. Syabeela Bt Syahali and Prof. Ir. Dr. Koo Voon Chet at MMU. Currently on leave of absence and continuing the work online, with simulation results and a review paper on scattering models in vegetation media pending publication.</p>
-        <dl class="facts">
-          <div><dt>Started</dt><dd>2023</dd></div>
-          <div><dt>Status</dt><dd>In progress · online</dd></div>
-          <div><dt>University</dt><dd>MMU</dd></div>
-        </dl>
-        <div class="chips"><span>Scattering models</span><span>Vegetation media</span><span>Simulation</span><span>Research</span></div>
-      </div>
-    </article>
-    <article class="cert">
-      <div class="cert-shot portrait">
-        <a href="certificates/utem-bcs-degree.jpg" aria-label="View the UTeM degree certificate full size">
-          <img src="certificates/utem-bcs-degree.jpg" width="706" height="983" loading="lazy" alt="Universiti Teknikal Malaysia Melaka degree certificate conferring the Bachelor of Computer Science (Software Development) with Honours upon Habeeb E Sadeed, Senate date 27th April 2022">
-        </a>
-      </div>
-      <div class="cert-body">
-        <span class="label">Universiti Teknikal Malaysia Melaka · Degree · 2018 – 2022</span>
-        <h3>Bachelor of Computer Science (Software Development) with Honours</h3>
-        <p>Honours degree studied from 2018 to 2022 at UTeM's Faculty of Information &amp; Communication Technology, focused on software development. The supplement transcript also records the Oracle Java Foundations Junior Associate professional certification as completed.</p>
-        <dl class="facts">
-          <div><dt>Conferred</dt><dd>April 2022</dd></div>
-          <div><dt>Final CGPA</dt><dd>3.59 · Excellent</dd></div>
-          <div><dt>Faculty</dt><dd>ICT</dd></div>
-        </dl>
-        <div class="chips"><span>Software development</span><span>Computer science</span><span>Java</span></div>
-        <div class="actions">
-          <a class="btn primary" href="certificates/utem-bcs-degree.jpg">View degree certificate</a>
-          <a class="btn" href="certificates/utem-supplement-transcript.jpg">View supplement transcript</a>
-        </div>
-      </div>
-    </article>
+    <div class="cert-group" id="certificates-courses">
+    <h3 class="cert-subhead">Courses</h3>
     <article class="cert">
       <div class="cert-shot">
         <a href="certificates/oracle-java-foundations.jpg" aria-label="View the Oracle Academy certificate full size">
@@ -410,18 +431,6 @@ section { border-top-color: var(--line); }
         <div class="actions"><a class="btn primary" href="https://www.udemy.com/certificate/UC-e3062bdb-b097-4f48-822e-fcb00dcf0a29/" rel="noopener">Verify on Udemy</a></div>
       </div>
     </article>
-    <article class="cert text-only">
-      <div class="cert-body">
-        <span class="label">School education · British Council</span>
-        <h3>A Levels &amp; O Levels</h3>
-        <p>Sat both O Levels (2011) and A Levels (2014) through the British Council, and received the Daily Star Award for O Level results.</p>
-        <dl class="facts">
-          <div><dt>A Levels</dt><dd>2014</dd></div>
-          <div><dt>O Levels</dt><dd>2011</dd></div>
-          <div><dt>O Level award</dt><dd>Daily Star Award</dd></div>
-        </dl>
-      </div>
-    </article>
     </div>
   </section>
 
@@ -429,9 +438,11 @@ section { border-top-color: var(--line); }
     <div class="contact">
       <span class="label">Contact</span>
       <h2>Let's work together.</h2>
-      <p>I'm looking for a web developer role. The best way to reach me is through GitHub, and I'm happy to walk you through any of my projects.</p>
+      <p>I'm looking for a web developer role. Email me at <a href="mailto:hsadeed7@gmail.com" style="color:#fff;font-weight:700">hsadeed7@gmail.com</a> or call <a href="tel:+60146116618" style="color:#fff;font-weight:700;white-space:nowrap">+60 14-611 6618</a>, and I'm happy to walk you through any of my projects. MMU student email: <a href="mailto:1221404183@student.mmu.edu.my" style="color:#fff">1221404183@student.mmu.edu.my</a></p>
       <div class="actions">
-        <a class="btn primary" href="https://github.com/hsadeed13">github.com/hsadeed13</a>
+        <a class="btn primary" href="mailto:hsadeed7@gmail.com">Email me</a>
+        <a class="btn" href="tel:+60146116618">Call +60 14-611 6618</a>
+        <a class="btn" href="https://github.com/hsadeed13">github.com/hsadeed13</a>
         <a class="btn" href="cv/Habeeb-E-Sadeed-CV.pdf" download="Habeeb-E-Sadeed-CV.pdf"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Download CV</a>
       </div>
     </div>
