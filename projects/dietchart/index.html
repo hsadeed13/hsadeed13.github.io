@@ -202,6 +202,7 @@ dialog p { color: #e8e6e2; text-align: center; margin: 12px 0 0; font-size: 16px
   .phones.three { grid-template-columns: 1fr 1fr; }
 }
 </style>
+<link rel="stylesheet" href="../../assets/motion.css">
 </head>
 <body>
 <nav class="wrap topnav" aria-label="Site"><a class="back" href="../../">&larr; All projects</a><a href="../../">Habeeb E Sadeed</a></nav>
@@ -210,7 +211,7 @@ dialog p { color: #e8e6e2; text-align: center; margin: 12px 0 0; font-size: 16px
   <div class="hero-top">
     <div>
       <p class="label" style="margin:0 0 18px">Project case study · Web app · 2026</p>
-      <h1>Diet<span>Chart</span></h1>
+      <h1 class="mx-rise">Diet<span>Chart</span></h1>
     </div>
     <p class="thesis">A diet plan and patient tracker. <strong>Dietitians build timed daily plans</strong>, and patients follow them on any device, <strong>ticking off every meal</strong> and checking in each day.</p>
   </div>
@@ -435,5 +436,6 @@ dialog p { color: #e8e6e2; text-align: center; margin: 12px 0 0; font-size: 16px
   dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
 })();
 </script>
+<script src="../../assets/motion.js"></script>
 </body>
 </html>

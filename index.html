@@ -188,6 +188,7 @@ section { border-top-color: var(--line); }
 .contact .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
 .nav a.link:hover { color: var(--accent); }
 </style>
+<link rel="stylesheet" href="assets/motion.css">
 </head>
 <body>
 
@@ -204,9 +205,9 @@ section { border-top-color: var(--line); }
   </nav>
 
   <div class="hero">
-    <span class="status"><i></i>Open to web developer roles</span>
-    <h1>Habeeb E<br><span>Sadeed</span></h1>
-    <div class="hero-foot">
+    <span class="status mx-rise"><i></i>Open to web developer roles</span>
+    <h1 class="mx-rise mx-rise-2">Habeeb E<br><span>Sadeed</span></h1>
+    <div class="hero-foot mx-rise mx-rise-3">
       <p class="lead">Web developer working with <strong>PHP, Laravel and MySQL</strong>. I build complete web applications: the database, the server logic, the admin tools behind them and front ends that work well on a phone.</p>
       <div class="actions">
         <a class="btn primary" href="projects/momentum/">See my latest project</a>
@@ -214,6 +215,9 @@ section { border-top-color: var(--line); }
         <a class="btn" href="https://github.com/hsadeed13">GitHub</a>
       </div>
     </div>
+  </div>
+  <div class="mx-ticker" aria-label="Technologies I work with">
+    <div class="mx-track"><ul><li><b>&#9679;</b>PHP 8</li><li><b>&#9679;</b>Laravel</li><li><b>&#9679;</b>MySQL</li><li><b>&#9679;</b>JavaScript</li><li><b>&#9679;</b>Tailwind CSS</li><li><b>&#9679;</b>Alpine.js</li><li><b>&#9679;</b>Stripe</li><li><b>&#9679;</b>PayPal</li><li><b>&#9679;</b>Eloquent ORM</li><li><b>&#9679;</b>Blade</li><li><b>&#9679;</b>Git &amp; GitHub</li><li><b>&#9679;</b>Claude</li><li><b>&#9679;</b>ChatGPT</li><li><b>&#9679;</b>GitHub Copilot</li><li><b>&#9679;</b>Java</li></ul><ul aria-hidden="true"><li><b>&#9679;</b>PHP 8</li><li><b>&#9679;</b>Laravel</li><li><b>&#9679;</b>MySQL</li><li><b>&#9679;</b>JavaScript</li><li><b>&#9679;</b>Tailwind CSS</li><li><b>&#9679;</b>Alpine.js</li><li><b>&#9679;</b>Stripe</li><li><b>&#9679;</b>PayPal</li><li><b>&#9679;</b>Eloquent ORM</li><li><b>&#9679;</b>Blade</li><li><b>&#9679;</b>Git &amp; GitHub</li><li><b>&#9679;</b>Claude</li><li><b>&#9679;</b>ChatGPT</li><li><b>&#9679;</b>GitHub Copilot</li><li><b>&#9679;</b>Java</li></ul></div>
   </div>
 </header>
 
@@ -332,33 +336,47 @@ section { border-top-color: var(--line); }
     <div class="sec-head">
       <h2><span class="num">03</span>Skills</h2>
     </div>
-    <div class="skills">
-      <div class="skill">
+    <div class="sk-tabs" role="group" aria-label="Filter skills" hidden>
+      <button type="button" class="sk-tab" data-cat="all" aria-pressed="true">All</button>
+      <button type="button" class="sk-tab" data-cat="server" aria-pressed="false">Back end</button>
+      <button type="button" class="sk-tab" data-cat="data" aria-pressed="false">Data</button>
+      <button type="button" class="sk-tab" data-cat="front" aria-pressed="false">Front end</button>
+      <button type="button" class="sk-tab" data-cat="tools" aria-pressed="false">Workflow</button>
+      <button type="button" class="sk-tab" data-cat="ai" aria-pressed="false">AI</button>
+    </div>
+    <div class="sk-grid">
+      <div class="sk-card" data-cat="server">
+        <span class="sk-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></span>
         <span class="label">Back end</span>
         <h3>Server</h3>
-        <ul><li>PHP 8</li><li>Laravel</li><li>Eloquent ORM</li><li>Authentication &amp; validation</li><li>Stripe &amp; PayPal APIs</li><li>Java</li></ul>
+        <div class="sk-pills"><button type="button" class="sk-pill" aria-pressed="false" data-used="momentum toppick">PHP 8</button><button type="button" class="sk-pill" aria-pressed="false" data-used="toppick">Laravel</button><button type="button" class="sk-pill" aria-pressed="false" data-used="toppick">Eloquent ORM</button><button type="button" class="sk-pill" aria-pressed="false" data-used="momentum toppick">Authentication &amp; validation</button><button type="button" class="sk-pill" aria-pressed="false" data-used="momentum">Stripe &amp; PayPal APIs</button><button type="button" class="sk-pill" aria-pressed="false">Java</button></div>
       </div>
-      <div class="skill">
+      <div class="sk-card" data-cat="data">
+        <span class="sk-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/><path d="M4 11.5v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></span>
         <span class="label">Data</span>
-        <h3>Databases</h3>
-        <ul><li>MySQL / MariaDB</li><li>Schema design</li><li>Migrations &amp; seeders</li><li>Relationships &amp; foreign keys</li></ul>
+        <h3>Implementing database concepts</h3>
+        <div class="sk-pills"><button type="button" class="sk-pill" aria-pressed="false" data-used="momentum toppick">MySQL / MariaDB</button><button type="button" class="sk-pill" aria-pressed="false" data-used="momentum toppick">Schema design</button><button type="button" class="sk-pill" aria-pressed="false" data-used="toppick">Migrations &amp; seeders</button><button type="button" class="sk-pill" aria-pressed="false">Relationships &amp; foreign keys</button></div>
       </div>
-      <div class="skill">
+      <div class="sk-card" data-cat="front">
+        <span class="sk-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 20V9"/></svg></span>
         <span class="label">Front end</span>
         <h3>Interface</h3>
-        <ul><li>HTML &amp; CSS</li><li>JavaScript</li><li>Tailwind CSS</li><li>Alpine.js</li><li>Blade templates</li></ul>
+        <div class="sk-pills"><button type="button" class="sk-pill" aria-pressed="false" data-used="momentum toppick">HTML &amp; CSS</button><button type="button" class="sk-pill" aria-pressed="false" data-used="momentum toppick">JavaScript</button><button type="button" class="sk-pill" aria-pressed="false" data-used="toppick">Tailwind CSS</button><button type="button" class="sk-pill" aria-pressed="false" data-used="toppick">Alpine.js</button><button type="button" class="sk-pill" aria-pressed="false" data-used="toppick">Blade templates</button></div>
       </div>
-      <div class="skill">
+      <div class="sk-card" data-cat="tools">
+        <span class="sk-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0 5 5L21 13l-8 8-3-3 6.3-6.3"/><path d="m3 21 6-6"/><path d="M9.3 9.3 6 6 3 7l-1-1 4-4 1 1-1 3 3.3 3.3"/></svg></span>
         <span class="label">Workflow</span>
         <h3>Tools</h3>
-        <ul><li>Git &amp; GitHub</li><li>Composer &amp; npm</li><li>XAMPP / WAMP</li><li>VS Code, PhpStorm</li></ul>
+        <div class="sk-pills"><button type="button" class="sk-pill" aria-pressed="false" data-used="momentum toppick">Git &amp; GitHub</button><button type="button" class="sk-pill" aria-pressed="false">Composer &amp; npm</button><button type="button" class="sk-pill" aria-pressed="false" data-used="momentum toppick">XAMPP / WAMP</button><button type="button" class="sk-pill" aria-pressed="false">VS Code, PhpStorm</button></div>
       </div>
-      <div class="skill">
+      <div class="sk-card" data-cat="ai">
+        <span class="sk-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></span>
         <span class="label">AI</span>
         <h3>AI &amp; automation</h3>
-        <ul><li>AI automation</li><li>Claude models</li><li>ChatGPT models</li><li>GitHub Copilot</li></ul>
+        <div class="sk-pills"><button type="button" class="sk-pill" aria-pressed="false">AI automation</button><button type="button" class="sk-pill" aria-pressed="false">Claude models</button><button type="button" class="sk-pill" aria-pressed="false">ChatGPT models</button><button type="button" class="sk-pill" aria-pressed="false">GitHub Copilot</button></div>
       </div>
     </div>
+    <div class="sk-detail" aria-live="polite" hidden><p class="sk-hint">Pick a skill to see which projects use it, or filter by area above.</p></div>
   </section>
 
   <section class="wrap" id="certificates">
@@ -454,5 +472,6 @@ section { border-top-color: var(--line); }
   <span>Hosted on GitHub Pages</span>
 </footer>
 
+<script src="assets/motion.js"></script>
 </body>
 </html>
