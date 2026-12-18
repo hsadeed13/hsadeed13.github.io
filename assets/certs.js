@@ -74,6 +74,7 @@
     'utem-bcs-degree': 'UTeM · Bachelor of Computer Science degree certificate',
     'utem-supplement-transcript': 'UTeM · Supplement transcript',
     'oracle-java-foundations': 'Oracle Academy · Java Foundations',
+    'udemy-angular-11': 'Udemy · Angular 11: Develop your first mobile app',
     'udemy-certificate': 'Udemy · Create your own Uber app with Flutter & Firebase'
   };
   var capFor = function (src) {
