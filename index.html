@@ -100,7 +100,7 @@ section { padding: 64px 0; border-top: 1px solid var(--line); }
 .project:hover .more { text-decoration: underline; }
 
 /* Skills */
-.skills { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); border-radius: 16px; background: var(--surface); overflow: hidden; }
+.skills { display: grid; grid-template-columns: repeat(5, 1fr); border: 1px solid var(--line); border-radius: 16px; background: var(--surface); overflow: hidden; }
 .skill { padding: 26px 24px; display: grid; gap: 14px; align-content: start; }
 .skill + .skill { border-left: 1px solid var(--line); }
 .skill h3 { font-size: 21px; font-weight: 700; }
@@ -141,7 +141,7 @@ footer { padding: 32px 0 48px; color: var(--muted); font-size: 15px; display: fl
   .project, .about, .cert { grid-template-columns: 1fr; }
   .hero-foot { grid-template-columns: 1fr; }
   .skills { grid-template-columns: 1fr 1fr; }
-  .skill:nth-child(3) { border-left: 0; }
+  .skill:nth-child(odd) { border-left: 0; }
   .skill:nth-child(n+3) { border-top: 1px solid var(--line); }
 }
 @media (max-width: 560px) {
@@ -302,6 +302,11 @@ section { border-top-color: var(--line); }
         <span class="label">Workflow</span>
         <h3>Tools</h3>
         <ul><li>Git &amp; GitHub</li><li>Composer &amp; npm</li><li>XAMPP / WAMP</li><li>VS Code, PhpStorm</li></ul>
+      </div>
+      <div class="skill">
+        <span class="label">AI</span>
+        <h3>AI &amp; automation</h3>
+        <ul><li>AI automation</li><li>Claude models</li><li>ChatGPT models</li><li>GitHub Copilot</li></ul>
       </div>
     </div>
   </section>
