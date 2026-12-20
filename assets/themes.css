@@ -1,4 +1,4 @@
-/* Home page section themes: Education = night timeline, Selected work = studio. */
+/* Home page section themes: Education = night timeline, Projects = studio. */
 html { overflow-x: clip; }
 
 /* Shared full-bleed band */
@@ -72,7 +72,7 @@ html { overflow-x: clip; }
 .tl-badge { display: inline-block; padding: 4px 10px; border-radius: 999px; background: linear-gradient(90deg, #ffd166, #ff9a52); color: #1c1300; font-size: 15px; animation: tl-shine 3s ease-in-out infinite; }
 @keyframes tl-shine { 50% { box-shadow: 0 0 18px rgba(255, 209, 102, .65); } }
 
-/* ---------- Selected work: studio ---------- */
+/* ---------- Projects: studio ---------- */
 .theme-studio::before {
   background:
     radial-gradient(rgba(232, 89, 12, .16) 1.3px, transparent 1.6px) 0 0 / 28px 28px,
