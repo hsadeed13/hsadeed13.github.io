@@ -1,0 +1,36 @@
+/* Light green buttons (replaces the orange ones). Loaded last so it wins. */
+:root {
+  --btn-green: #7ed492;
+  --btn-green-hover: #5fc278;
+  --btn-green-ink: #0f3a22;
+}
+
+.btn.primary,
+.contact .btn.primary,
+.theme-gallery .btn.primary,
+.theme-night .btn.primary {
+  background: var(--btn-green);
+  border-color: var(--btn-green);
+  color: var(--btn-green-ink);
+}
+
+.btn.primary:hover,
+.contact .btn.primary:hover,
+.theme-gallery .btn.primary:hover,
+.theme-night .btn.primary:hover {
+  background: var(--btn-green-hover);
+  border-color: var(--btn-green-hover);
+  color: var(--btn-green-ink);
+}
+
+/* Reference letter buttons keep their own colours */
+.ref-card .btn.primary,
+.ref-card .btn.primary:hover { color: #fff; }
+
+/* Skill buttons: hover outline and selected state */
+.sk-pill:hover { border-color: var(--btn-green-hover); }
+.sk-pill[aria-pressed="true"] {
+  background: var(--btn-green);
+  border-color: var(--btn-green);
+  color: var(--btn-green-ink);
+}
