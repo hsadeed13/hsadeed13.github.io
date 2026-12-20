@@ -187,6 +187,30 @@ section { border-top-color: var(--line); }
 .contact .label { color: #ffb489; }
 .contact .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
 .nav a.link:hover { color: var(--accent); }
+
+/* Career objective + Open to Work */
+.goal { display: grid; grid-template-columns: 1fr 1.25fr; gap: 28px; align-items: stretch; }
+.goal-obj { background: var(--surface); border-radius: 20px; box-shadow: var(--shadow); padding: 32px 34px; border-left: 6px solid var(--blue); display: grid; gap: 14px; align-content: start; }
+.goal-obj h3 { font-size: 28px; color: var(--blue); }
+.goal-obj p { margin: 0; color: var(--ink); }
+.otw { position: relative; overflow: hidden; border-radius: 20px; padding: 32px 34px; color: #fff; display: grid; gap: 16px; align-content: start;
+  background: linear-gradient(125deg, #e8590c 0%, #f27a2e 55%, #ff9a52 100%); box-shadow: var(--shadow-lg), 0 0 0 3px rgba(232, 89, 12, .25); }
+.otw::after { content: ""; position: absolute; right: -60px; top: -60px; width: 220px; height: 220px; border-radius: 50%; background: rgba(255,255,255,.12); pointer-events: none; }
+.otw h3 { display: flex; align-items: center; gap: 12px; font-size: 32px; }
+.otw h3 i { width: 14px; height: 14px; border-radius: 50%; background: #3ee06a; box-shadow: 0 0 0 5px rgba(255,255,255,.35); flex: none; }
+.otw p { margin: 0; font-size: 19px; }
+.otw-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.otw-tags span { font-size: 15px; font-weight: 700; line-height: 1; padding: 9px 13px; border-radius: 999px; background: #fff; color: #c94a06; }
+.otw-tags span.m { background: rgba(255,255,255,.18); color: #fff; border: 1px solid rgba(255,255,255,.65); }
+.otw ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.otw li { position: relative; padding-left: 30px; line-height: 1.45; }
+.otw li::before { content: "\2713"; position: absolute; left: 0; top: 1px; width: 20px; height: 20px; border-radius: 50%; background: #fff; color: #c94a06; font-size: 13px; font-weight: 800; display: grid; place-items: center; }
+.otw .btn { width: fit-content; background: #fff; border-color: #fff; color: #c94a06; }
+.otw .btn:hover { background: var(--ink); border-color: var(--ink); color: #fff; }
+a.status { text-decoration: none; color: var(--muted); }
+a.status:hover { color: var(--accent); }
+@media (max-width: 900px) { .goal { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .goal-obj, .otw { padding: 26px 22px; } .otw h3 { font-size: 27px; } }
 </style>
 <link rel="stylesheet" href="assets/motion.css">
 <link rel="stylesheet" href="assets/themes.css">
@@ -199,6 +223,7 @@ section { border-top-color: var(--line); }
   <nav class="nav" aria-label="Site">
     <a class="mark" href="./" aria-label="Habeeb E Sadeed, home">HS</a>
     <ul>
+      <li><a class="link" href="#objective">Objective</a></li>
       <li><a class="link" href="#education">Education</a></li>
       <li><a class="link" href="#projects">Projects</a></li>
       <li><a class="link" href="#skills">Skills</a></li>
@@ -209,7 +234,7 @@ section { border-top-color: var(--line); }
   </nav>
 
   <div class="hero">
-    <span class="status mx-rise"><i></i>Open to web developer roles</span>
+    <a class="status mx-rise" href="#open-to-work"><i></i>Open to work · web development &amp; administrative roles</a>
     <h1 class="mx-rise mx-rise-2">Habeeb E<br><span>Sadeed</span></h1>
     <div class="hero-foot mx-rise mx-rise-3">
       <p class="lead">Web developer working with <strong>PHP, Laravel and MySQL</strong>. I build complete web applications: the database, the server logic, the admin tools behind them and front ends that work well on a phone.</p>
@@ -226,9 +251,33 @@ section { border-top-color: var(--line); }
 </header>
 
 <main>
+  <section class="wrap" id="objective">
+    <div class="sec-head">
+      <h2><span class="num">01</span>Career objective</h2>
+      <p class="band-note">What I do, and what I can bring to your company.</p>
+    </div>
+    <div class="goal">
+      <div class="goal-obj">
+        <span class="label">Career objective</span>
+        <h3>Build, deploy, deliver.</h3>
+        <p>Web developer who designs, builds and deploys complete web applications end to end, from database design and server logic to Stripe and PayPal billing, admin panels and phone-first interfaces, aiming to deliver reliable, secure software that adds real value to a team.</p>
+      </div>
+      <div class="otw" id="open-to-work">
+        <h3><i aria-hidden="true"></i>Open to work</h3>
+        <div class="otw-tags"><span>Web development</span><span>Administrative roles</span><span class="m">Onsite</span><span class="m">Remote</span><span class="m">Hybrid</span></div>
+        <p>Available now for web development and administrative roles in an office setup. <strong>What I will contribute:</strong></p>
+        <ul>
+          <li>Study the company&rsquo;s <strong>research gaps, limitations and requirements</strong> to find where its systems fall short</li>
+          <li>Design, build and deploy <strong>scalable systems</strong> that close those gaps, from the database to the live release</li>
+          <li>Work <strong>proactively</strong>, bringing a research mindset from my Master&rsquo;s alongside hands-on development</li>
+        </ul>
+        <a class="btn" href="mailto:hsadeed7@gmail.com">Let&rsquo;s talk &rarr;</a>
+      </div>
+    </div>
+  </section>
   <section class="wrap theme-night" id="education">
     <div class="sec-head">
-      <h2><span class="num">01</span>Education</h2>
+      <h2><span class="num">02</span>Education</h2>
       <p class="band-note">From O Levels to a research master's. Open any step for the details.</p>
     </div>
     <ol class="tl">
@@ -301,7 +350,7 @@ section { border-top-color: var(--line); }
 
   <section class="wrap theme-studio" id="projects">
     <div class="sec-head">
-      <h2><span class="num">02</span>Projects</h2>
+      <h2><span class="num">03</span>Projects</h2>
       <p class="band-note">Move your mouse over a project, then open the case study.</p>
     </div>
 
@@ -362,7 +411,7 @@ section { border-top-color: var(--line); }
 
   <section class="wrap" id="skills">
     <div class="sec-head">
-      <h2><span class="num">03</span>Skills</h2>
+      <h2><span class="num">04</span>Skills</h2>
     </div>
     <div class="sk-tabs" role="group" aria-label="Filter skills" hidden>
       <button type="button" class="sk-tab" data-cat="all" aria-pressed="true">All</button>
@@ -409,7 +458,7 @@ section { border-top-color: var(--line); }
 
   <section class="wrap theme-gallery" id="certificates">
     <div class="sec-head">
-      <h2><span class="num">04</span>Certificates</h2>
+      <h2><span class="num">05</span>Certificates</h2>
       <p class="band-note">Tilt a certificate with your mouse, or click it to open the full-screen viewer.</p>
     </div>
     <div class="cg-stats" aria-label="Certificate summary">
@@ -520,7 +569,7 @@ section { border-top-color: var(--line); }
 
   <section class="wrap theme-academic" id="references">
     <div class="sec-head">
-      <h2><span class="num">05</span>References</h2>
+      <h2><span class="num">06</span>References</h2>
       <p class="band-note">Recommendation letters from two of my lecturers at UTeM, written in 2023 for my Malaysia International Scholarship application. Signatures are kept on file.</p>
     </div>
     <div class="ref-grid">
@@ -577,7 +626,7 @@ section { border-top-color: var(--line); }
     <div class="contact">
       <span class="label">Contact</span>
       <h2>Let's work together.</h2>
-      <p>I'm looking for a web developer role. Email me at <a href="mailto:hsadeed7@gmail.com" style="color:#fff;font-weight:700">hsadeed7@gmail.com</a> or call <a href="tel:+60146116618" style="color:#fff;font-weight:700;white-space:nowrap">+60 14-611 6618</a>, and I'm happy to walk you through any of my projects. MMU student email: <a href="mailto:1221404183@student.mmu.edu.my" style="color:#fff">1221404183@student.mmu.edu.my</a></p>
+      <p>I'm open to web development and administrative roles, onsite, remote or hybrid. Email me at <a href="mailto:hsadeed7@gmail.com" style="color:#fff;font-weight:700">hsadeed7@gmail.com</a> or call <a href="tel:+60146116618" style="color:#fff;font-weight:700;white-space:nowrap">+60 14-611 6618</a>, and I'm happy to walk you through any of my projects. MMU student email: <a href="mailto:1221404183@student.mmu.edu.my" style="color:#fff">1221404183@student.mmu.edu.my</a></p>
       <div class="actions">
         <a class="btn primary" href="mailto:hsadeed7@gmail.com">Email me</a>
         <a class="btn" href="tel:+60146116618">Call +60 14-611 6618</a>
