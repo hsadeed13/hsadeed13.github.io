@@ -229,13 +229,13 @@ a.status:hover { color: var(--accent); }
 @media (max-width: 560px) { .hc { width: 100%; } }
 
 /* Highlighted section notes */
-#objective .sec-head .band-note, #education .sec-head .band-note {
+#education .sec-head .band-note {
   position: relative; max-width: 52ch; padding: 12px 18px 12px 46px; border-radius: 12px;
   font-size: 18px; font-weight: 700; line-height: 1.45; color: var(--ink);
   background: color-mix(in srgb, var(--accent) 12%, var(--surface)); border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
   border-left: 5px solid var(--accent); box-shadow: var(--shadow);
 }
-#objective .sec-head .band-note::before, #education .sec-head .band-note::before {
+#education .sec-head .band-note::before {
   content: "\2605"; position: absolute; left: 14px; top: 50%; transform: translateY(-50%);
   width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center;
   background: var(--accent); color: #fff; font-size: 12px; line-height: 1;
