@@ -193,20 +193,23 @@ section { border-top-color: var(--line); }
 .goal-obj { background: var(--surface); border-radius: 20px; box-shadow: var(--shadow); padding: 32px 34px; border-left: 6px solid var(--blue); display: grid; gap: 14px; align-content: start; }
 .goal-obj h3 { font-size: 28px; color: var(--blue); }
 .goal-obj p { margin: 0; color: var(--ink); }
-.otw { position: relative; overflow: hidden; border-radius: 20px; padding: 32px 34px; color: #fff; display: grid; gap: 16px; align-content: start;
-  background: linear-gradient(125deg, #e8590c 0%, #f27a2e 55%, #ff9a52 100%); box-shadow: var(--shadow-lg), 0 0 0 3px rgba(232, 89, 12, .25); }
-.otw::after { content: ""; position: absolute; right: -60px; top: -60px; width: 220px; height: 220px; border-radius: 50%; background: rgba(255,255,255,.12); pointer-events: none; }
-.otw h3 { display: flex; align-items: center; gap: 12px; font-size: 32px; }
-.otw h3 i { width: 14px; height: 14px; border-radius: 50%; background: #3ee06a; box-shadow: 0 0 0 5px rgba(255,255,255,.35); flex: none; }
+.otw { position: relative; overflow: hidden; border-radius: 20px; padding: 32px 34px; color: #14432a; display: grid; gap: 16px; align-content: start;
+  background: linear-gradient(135deg, #effcf2 0%, #d8f5e0 60%, #c3eecf 100%); border: 2px solid #5cc77a; box-shadow: var(--shadow-lg); }
+.otw::after { content: ""; position: absolute; right: -60px; top: -60px; width: 220px; height: 220px; border-radius: 50%; background: rgba(92, 199, 122, .16); pointer-events: none; }
+.otw h3 { display: flex; align-items: center; gap: 12px; font-size: 32px; color: #1b6b3a; }
+.otw h3 i { width: 14px; height: 14px; border-radius: 50%; background: #f59f00; box-shadow: 0 0 0 5px rgba(245, 159, 0, .25); flex: none; animation: otw-pulse 2.2s ease-in-out infinite; }
+@keyframes otw-pulse { 50% { box-shadow: 0 0 0 9px rgba(245, 159, 0, 0); } }
 .otw p { margin: 0; font-size: 19px; }
+.otw strong { color: #1b6b3a; }
 .otw-tags { display: flex; flex-wrap: wrap; gap: 8px; }
-.otw-tags span { font-size: 15px; font-weight: 700; line-height: 1; padding: 9px 13px; border-radius: 999px; background: #fff; color: #c94a06; }
-.otw-tags span.m { background: rgba(255,255,255,.18); color: #fff; border: 1px solid rgba(255,255,255,.65); }
+.otw-tags span { font-size: 15px; font-weight: 700; line-height: 1; padding: 9px 13px; border-radius: 999px; background: #2f9e55; color: #fff; }
+.otw-tags span.m { background: #fff; color: #1b6b3a; border: 1px solid #5cc77a; }
 .otw ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 .otw li { position: relative; padding-left: 30px; line-height: 1.45; }
-.otw li::before { content: "\2713"; position: absolute; left: 0; top: 1px; width: 20px; height: 20px; border-radius: 50%; background: #fff; color: #c94a06; font-size: 13px; font-weight: 800; display: grid; place-items: center; }
-.otw .btn { width: fit-content; background: #fff; border-color: #fff; color: #c94a06; }
-.otw .btn:hover { background: var(--ink); border-color: var(--ink); color: #fff; }
+.otw li::before { content: "\2713"; position: absolute; left: 0; top: 1px; width: 20px; height: 20px; border-radius: 50%; background: #2f9e55; color: #fff; font-size: 13px; font-weight: 800; display: grid; place-items: center; }
+.otw .btn { width: fit-content; background: #2f9e55; border-color: #2f9e55; color: #fff; }
+.otw .btn:hover { background: #1b6b3a; border-color: #1b6b3a; color: #fff; }
+@media (prefers-reduced-motion: reduce) { .otw h3 i { animation: none; } }
 a.status { text-decoration: none; color: var(--muted); }
 a.status:hover { color: var(--accent); }
 @media (max-width: 900px) { .goal { grid-template-columns: 1fr; } }
